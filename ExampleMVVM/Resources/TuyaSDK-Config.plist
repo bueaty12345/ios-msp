@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- 涂鸦SDK配置 -->
+    <key>TuyaAppKey</key>
+    <string>jagk3swwq5gda5mugp5r</string>
+    
+    <key>TuyaSecretKey</key>
+    <string>45t4vkdue3wcw4jdkdtnmsjjycns54yx</string>
+    
+    <key>TuyaAppGroupId</key>
+    <string>group.com.cleanarchitecture.examplemvvm</string>
+    
+    <!-- 涂鸦SDK调试模式 -->
+    <key>TuyaDebugMode</key>
+    <true/>
+    
+    <!-- 涂鸦SDK版本 -->
+    <key>TuyaSDKVersion</key>
+    <string>5.0</string>
+    
+    <!-- 支持的语言 -->
+    <key>TuyaSupportedLanguages</key>
+    <array>
+        <string>en</string>
+        <string>zh-Hans</string>
+        <string>zh-Hant</string>
+    </array>
+</dict>
+</plist>

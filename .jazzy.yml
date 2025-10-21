@@ -1,0 +1,74 @@
+# Jazzy配置文件
+# 用于生成API文档
+
+# 项目配置
+module: ExampleMVVM
+author: CleanArchitecture Team
+author_url: https://github.com/cleanarchitecture
+github_url: https://github.com/cleanarchitecture/iOS-Clean-Architecture-MVVM
+github_file_prefix: https://github.com/cleanarchitecture/iOS-Clean-Architecture-MVVM/blob/master
+
+# 文档配置
+readme: README.md
+documentation: ARCHITECTURE.md
+output: docs
+
+# 主题配置
+theme: fullwidth
+template_directory: docs/templates
+
+# 包含的模块
+module_version: 1.0.0
+min_acl: public
+skip_undocumented: false
+
+# 排除的文件
+exclude:
+  - ExampleMVVMTests
+  - ExampleMVVMUITests
+  - ExampleMVVM/Stubs
+  - ExampleMVVM/Mocks
+
+# 自定义头部
+custom_head: |
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    .nav-group-name {
+      font-weight: bold;
+      color: #007AFF;
+    }
+    .nav-group-task {
+      margin-left: 20px;
+    }
+    .content {
+      max-width: 1200px;
+    }
+  </style>
+
+# 自定义头部内容
+custom_categories:
+  - name: "🏗️ Architecture"
+    children:
+      - name: "Domain Layer"
+        children:
+          - name: "Entities"
+          - name: "Use Cases"
+          - name: "Interfaces"
+      - name: "Data Layer"
+        children:
+          - name: "Repositories"
+          - name: "Data Sources"
+          - name: "Storage"
+      - name: "Presentation Layer"
+        children:
+          - name: "ViewModels"
+          - name: "Views"
+          - name: "Coordinators"
+      - name: "Infrastructure Layer"
+        children:
+          - name: "Networking"
+          - name: "External APIs"
+          - name: "Utilities"
+
+# 输出格式
+format: html
