@@ -1,6 +1,7 @@
 import Foundation
+#if !targetEnvironment(simulator)
 import ThingSmartHomeKit
-import ThingSmartBusinessExtensionKit
+#endif
 
 // MARK: - 涂鸦SDK配置
 public struct TuyaSDKConfiguration {
@@ -22,33 +23,47 @@ public class TuyaSDKManager {
     private init() {}
 
     // MARK: - 初始化状态
-    private var isInitialized = false
+    private var _isInitialized = false
 
     // MARK: - Public Methods
 
     /// 初始化SDK
     public func initialize(with configuration: TuyaSDKConfiguration) {
+        #if targetEnvironment(simulator)
+        print("⚠️ 涂鸦SDK不支持模拟器环境，跳过初始化")
+        _isInitialized = false
+        #else
         let sdkConfig = ThingSDKConfig()
         sdkConfig.appKey = configuration.appKey
         sdkConfig.secretKey = configuration.secretKey
 
         ThingSmartSDK.sharedInstance().start(with: sdkConfig)
-        isInitialized = true
+        _isInitialized = true
 
         print("🚀 涂鸦SDK初始化完成")
         print("📱 App Key: \(configuration.appKey.prefix(10))...")
         print("🔑 Secret Key: \(configuration.secretKey.prefix(10))...")
+        #endif
     }
 
     /// 检查初始化状态
     public var isInitialized: Bool {
-        return isInitialized && ThingSmartSDK.sharedInstance().isInitialized
+        #if targetEnvironment(simulator)
+        return false
+        #else
+        return _isInitialized && ThingSmartSDK.sharedInstance().isInitialized
+        #endif
     }
 
     /// 重置SDK
     public func reset() {
+        #if targetEnvironment(simulator)
+        print("⚠️ 涂鸦SDK不支持模拟器环境，跳过重置")
+        _isInitialized = false
+        #else
         ThingSmartSDK.sharedInstance().stop()
-        isInitialized = false
+        _isInitialized = false
+        #endif
     }
 }
 

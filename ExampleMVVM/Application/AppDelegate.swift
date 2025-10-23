@@ -13,8 +13,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
     ) -> Bool {
 
-        // 初始化涂鸦SDK（iOS 13.0+支持）
-        TuyaSDKInitializer.shared.initializeTuyaSDK()
+        // 涂鸦SDK初始化（需要安装CocoaPods依赖后才能使用）
+        // TODO: 安装依赖后取消注释
+        // TuyaSDKInitializer.shared.initializeTuyaSDK()
 
         AppAppearance.setupAppearance()
         window = UIWindow(frame: UIScreen.main.bounds)

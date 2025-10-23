@@ -43,18 +43,6 @@ target 'ExampleMVVMUITests' do
   use_frameworks!
 end
 
-# Widget扩展Target (如果需要)
-target 'ExampleMVVMWidget' do
-  use_frameworks!
-  
-  # 所有扩展程序 target ，只要引入 ThingSmartHomeKit 则必须同时引入 ThingSmartCryption
-  pod "ThingSmartCryption", :path => './ExampleMVVM/ios_core_sdk'
-  pod "ThingSmartHomeKit"
-  
-  # ThingSmartBusinessExtensionKit 不仅包含了 ThingSmartHomeKit 的所有功能，还提供了更多便捷的扩展能力。
-  pod "ThingSmartBusinessExtensionKit"
-end
-
 # 后安装脚本 - 涂鸦SDK最新配置
 post_install do |installer|
   installer.pods_project.targets.each do |target|
