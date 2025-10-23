@@ -37,7 +37,7 @@
 - Xcode 15.0+
 - iOS 13.0+
 - Swift 5.0+
-- CocoaPods (推荐)
+- CocoaPods (推荐) 2
 
 ### 安装步骤
 
