@@ -123,6 +123,72 @@
 		6C0F72E229CF0F5B0005020A /* DispatchQueueType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C0F72E129CF0F5A0005020A /* DispatchQueueType.swift */; };
 		6C0F72E329CF115F0005020A /* DispatchQueueType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C0F72E129CF0F5A0005020A /* DispatchQueueType.swift */; };
 		6C0F72E629CF12930005020A /* DispatchQueueTypeMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C0F72E429CF12180005020A /* DispatchQueueTypeMock.swift */; };
+		E477DF712EAA983200F8A629 /* CleaningRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6C2EAA983200F8A629 /* CleaningRecord.swift */; };
+		E477DF722EAA983200F8A629 /* DeviceSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6E2EAA983200F8A629 /* DeviceSettings.swift */; };
+		E477DF732EAA983200F8A629 /* Device.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6D2EAA983200F8A629 /* Device.swift */; };
+		E477DF742EAA983200F8A629 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF702EAA983200F8A629 /* User.swift */; };
+		E477DF752EAA983200F8A629 /* Pet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6F2EAA983200F8A629 /* Pet.swift */; };
+		E477DF762EAA983200F8A629 /* CleaningRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6C2EAA983200F8A629 /* CleaningRecord.swift */; };
+		E477DF772EAA983200F8A629 /* DeviceSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6E2EAA983200F8A629 /* DeviceSettings.swift */; };
+		E477DF782EAA983200F8A629 /* Device.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6D2EAA983200F8A629 /* Device.swift */; };
+		E477DF792EAA983200F8A629 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF702EAA983200F8A629 /* User.swift */; };
+		E477DF7A2EAA983200F8A629 /* Pet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6F2EAA983200F8A629 /* Pet.swift */; };
+		E477DF7B2EAA983200F8A629 /* CleaningRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6C2EAA983200F8A629 /* CleaningRecord.swift */; };
+		E477DF7C2EAA983200F8A629 /* DeviceSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6E2EAA983200F8A629 /* DeviceSettings.swift */; };
+		E477DF7D2EAA983200F8A629 /* Device.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6D2EAA983200F8A629 /* Device.swift */; };
+		E477DF7E2EAA983200F8A629 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF702EAA983200F8A629 /* User.swift */; };
+		E477DF7F2EAA983200F8A629 /* Pet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF6F2EAA983200F8A629 /* Pet.swift */; };
+		E477DF8C2EAA989900F8A629 /* DeviceControlViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF842EAA989900F8A629 /* DeviceControlViewController.swift */; };
+		E477DF8D2EAA989900F8A629 /* AuthOptionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF802EAA989900F8A629 /* AuthOptionsViewController.swift */; };
+		E477DF8F2EAA989900F8A629 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF892EAA989900F8A629 /* SplashViewController.swift */; };
+		E477DF902EAA989900F8A629 /* RegisterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF822EAA989900F8A629 /* RegisterViewController.swift */; };
+		E477DF912EAA989900F8A629 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF812EAA989900F8A629 /* LoginViewController.swift */; };
+		E477DF932EAA989900F8A629 /* DeviceControlViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF842EAA989900F8A629 /* DeviceControlViewController.swift */; };
+		E477DF942EAA989900F8A629 /* AuthOptionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF802EAA989900F8A629 /* AuthOptionsViewController.swift */; };
+		E477DF962EAA989900F8A629 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF892EAA989900F8A629 /* SplashViewController.swift */; };
+		E477DF972EAA989900F8A629 /* RegisterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF822EAA989900F8A629 /* RegisterViewController.swift */; };
+		E477DF982EAA989900F8A629 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF812EAA989900F8A629 /* LoginViewController.swift */; };
+		E477DF9A2EAA989900F8A629 /* DeviceControlViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF842EAA989900F8A629 /* DeviceControlViewController.swift */; };
+		E477DF9B2EAA989900F8A629 /* AuthOptionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF802EAA989900F8A629 /* AuthOptionsViewController.swift */; };
+		E477DF9D2EAA989900F8A629 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF892EAA989900F8A629 /* SplashViewController.swift */; };
+		E477DF9E2EAA989900F8A629 /* RegisterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF822EAA989900F8A629 /* RegisterViewController.swift */; };
+		E477DF9F2EAA989900F8A629 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DF812EAA989900F8A629 /* LoginViewController.swift */; };
+		E477DFA72EAA9A4400F8A629 /* TuyaSDKInitializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA62EAA9A4400F8A629 /* TuyaSDKInitializer.swift */; };
+		E477DFA82EAA9A4400F8A629 /* TuyaDeviceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA42EAA9A4400F8A629 /* TuyaDeviceService.swift */; };
+		E477DFA92EAA9A4400F8A629 /* MoviesSceneDIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA22EAA9A4400F8A629 /* MoviesSceneDIContainer.swift */; };
+		E477DFAA2EAA9A4400F8A629 /* AppDIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA12EAA9A4400F8A629 /* AppDIContainer.swift */; };
+		E477DFAB2EAA9A4400F8A629 /* TuyaSDKConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA52EAA9A4400F8A629 /* TuyaSDKConfiguration.swift */; };
+		E477DFAC2EAA9A4400F8A629 /* TuyaSDKInitializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA62EAA9A4400F8A629 /* TuyaSDKInitializer.swift */; };
+		E477DFAD2EAA9A4400F8A629 /* TuyaDeviceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA42EAA9A4400F8A629 /* TuyaDeviceService.swift */; };
+		E477DFAE2EAA9A4400F8A629 /* MoviesSceneDIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA22EAA9A4400F8A629 /* MoviesSceneDIContainer.swift */; };
+		E477DFAF2EAA9A4400F8A629 /* AppDIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA12EAA9A4400F8A629 /* AppDIContainer.swift */; };
+		E477DFB02EAA9A4400F8A629 /* TuyaSDKConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA52EAA9A4400F8A629 /* TuyaSDKConfiguration.swift */; };
+		E477DFB12EAA9A4400F8A629 /* TuyaSDKInitializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA62EAA9A4400F8A629 /* TuyaSDKInitializer.swift */; };
+		E477DFB22EAA9A4400F8A629 /* TuyaDeviceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA42EAA9A4400F8A629 /* TuyaDeviceService.swift */; };
+		E477DFB32EAA9A4400F8A629 /* MoviesSceneDIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA22EAA9A4400F8A629 /* MoviesSceneDIContainer.swift */; };
+		E477DFB42EAA9A4400F8A629 /* AppDIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA12EAA9A4400F8A629 /* AppDIContainer.swift */; };
+		E477DFB52EAA9A4400F8A629 /* TuyaSDKConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFA52EAA9A4400F8A629 /* TuyaSDKConfiguration.swift */; };
+		E477DFBA2EAA9BAD00F8A629 /* DeviceListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFB82EAA9BAD00F8A629 /* DeviceListViewModel.swift */; };
+		E477DFBB2EAA9BAD00F8A629 /* DeviceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFB62EAA9BAD00F8A629 /* DeviceCardView.swift */; };
+		E477DFBC2EAA9BAD00F8A629 /* DeviceListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFB72EAA9BAD00F8A629 /* DeviceListViewController.swift */; };
+		E477DFBD2EAA9BAD00F8A629 /* DeviceListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFB82EAA9BAD00F8A629 /* DeviceListViewModel.swift */; };
+		E477DFBE2EAA9BAD00F8A629 /* DeviceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFB62EAA9BAD00F8A629 /* DeviceCardView.swift */; };
+		E477DFBF2EAA9BAD00F8A629 /* DeviceListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFB72EAA9BAD00F8A629 /* DeviceListViewController.swift */; };
+		E477DFC02EAA9BAD00F8A629 /* DeviceListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFB82EAA9BAD00F8A629 /* DeviceListViewModel.swift */; };
+		E477DFC12EAA9BAD00F8A629 /* DeviceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFB62EAA9BAD00F8A629 /* DeviceCardView.swift */; };
+		E477DFC22EAA9BAD00F8A629 /* DeviceListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFB72EAA9BAD00F8A629 /* DeviceListViewController.swift */; };
+		E477DFC62EAAA3C600F8A629 /* DevicePairingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFC42EAAA3C600F8A629 /* DevicePairingViewController.swift */; };
+		E477DFC72EAAA3C600F8A629 /* DevicePairingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFC42EAAA3C600F8A629 /* DevicePairingViewController.swift */; };
+		E477DFC82EAAA3C600F8A629 /* DevicePairingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFC42EAAA3C600F8A629 /* DevicePairingViewController.swift */; };
+		E477DFCD2EAAAD8600F8A629 /* DevicePairingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFC92EAAAD8600F8A629 /* DevicePairingViewModel.swift */; };
+		E477DFCE2EAAAD8600F8A629 /* DevicePairingViewStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFCA2EAAAD8600F8A629 /* DevicePairingViewStyle.swift */; };
+		E477DFCF2EAAAD8600F8A629 /* DevicePairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFCB2EAAAD8600F8A629 /* DevicePairingView.swift */; };
+		E477DFD02EAAAD8600F8A629 /* DevicePairingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFC92EAAAD8600F8A629 /* DevicePairingViewModel.swift */; };
+		E477DFD12EAAAD8600F8A629 /* DevicePairingViewStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFCA2EAAAD8600F8A629 /* DevicePairingViewStyle.swift */; };
+		E477DFD22EAAAD8600F8A629 /* DevicePairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFCB2EAAAD8600F8A629 /* DevicePairingView.swift */; };
+		E477DFD32EAAAD8600F8A629 /* DevicePairingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFC92EAAAD8600F8A629 /* DevicePairingViewModel.swift */; };
+		E477DFD42EAAAD8600F8A629 /* DevicePairingViewStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFCA2EAAAD8600F8A629 /* DevicePairingViewStyle.swift */; };
+		E477DFD52EAAAD8600F8A629 /* DevicePairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E477DFCB2EAAAD8600F8A629 /* DevicePairingView.swift */; };
 		FC2B715C2156FF93002BD59E /* AppAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC2B715B2156FF93002BD59E /* AppAppearance.swift */; };
 		FC740818216555C500FE52A5 /* UserDefaultsMoviesQueriesStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC740817216555C500FE52A5 /* UserDefaultsMoviesQueriesStorage.swift */; };
 		FC74081A2165574400FE52A5 /* MovieQuery.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC7408192165574400FE52A5 /* MovieQuery.swift */; };
@@ -417,6 +483,28 @@
 		6C0F72E129CF0F5A0005020A /* DispatchQueueType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DispatchQueueType.swift; sourceTree = "<group>"; };
 		6C0F72E429CF12180005020A /* DispatchQueueTypeMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DispatchQueueTypeMock.swift; sourceTree = "<group>"; };
 		E41807622EAA8C3100964223 /* ThingSmartCryption.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = ThingSmartCryption.framework; sourceTree = "<group>"; };
+		E477DF6C2EAA983200F8A629 /* CleaningRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleaningRecord.swift; sourceTree = "<group>"; };
+		E477DF6D2EAA983200F8A629 /* Device.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Device.swift; sourceTree = "<group>"; };
+		E477DF6E2EAA983200F8A629 /* DeviceSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSettings.swift; sourceTree = "<group>"; };
+		E477DF6F2EAA983200F8A629 /* Pet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pet.swift; sourceTree = "<group>"; };
+		E477DF702EAA983200F8A629 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		E477DF802EAA989900F8A629 /* AuthOptionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthOptionsViewController.swift; sourceTree = "<group>"; };
+		E477DF812EAA989900F8A629 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		E477DF822EAA989900F8A629 /* RegisterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewController.swift; sourceTree = "<group>"; };
+		E477DF842EAA989900F8A629 /* DeviceControlViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceControlViewController.swift; sourceTree = "<group>"; };
+		E477DF892EAA989900F8A629 /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
+		E477DFA12EAA9A4400F8A629 /* AppDIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDIContainer.swift; sourceTree = "<group>"; };
+		E477DFA22EAA9A4400F8A629 /* MoviesSceneDIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesSceneDIContainer.swift; sourceTree = "<group>"; };
+		E477DFA42EAA9A4400F8A629 /* TuyaDeviceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaDeviceService.swift; sourceTree = "<group>"; };
+		E477DFA52EAA9A4400F8A629 /* TuyaSDKConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaSDKConfiguration.swift; sourceTree = "<group>"; };
+		E477DFA62EAA9A4400F8A629 /* TuyaSDKInitializer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaSDKInitializer.swift; sourceTree = "<group>"; };
+		E477DFB62EAA9BAD00F8A629 /* DeviceCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCardView.swift; sourceTree = "<group>"; };
+		E477DFB72EAA9BAD00F8A629 /* DeviceListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceListViewController.swift; sourceTree = "<group>"; };
+		E477DFB82EAA9BAD00F8A629 /* DeviceListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceListViewModel.swift; sourceTree = "<group>"; };
+		E477DFC42EAAA3C600F8A629 /* DevicePairingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicePairingViewController.swift; sourceTree = "<group>"; };
+		E477DFC92EAAAD8600F8A629 /* DevicePairingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicePairingViewModel.swift; sourceTree = "<group>"; };
+		E477DFCA2EAAAD8600F8A629 /* DevicePairingViewStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicePairingViewStyle.swift; sourceTree = "<group>"; };
+		E477DFCB2EAAAD8600F8A629 /* DevicePairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicePairingView.swift; sourceTree = "<group>"; };
 		FC2B715B2156FF93002BD59E /* AppAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAppearance.swift; sourceTree = "<group>"; };
 		FC740817216555C500FE52A5 /* UserDefaultsMoviesQueriesStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsMoviesQueriesStorage.swift; sourceTree = "<group>"; };
 		FC7408192165574400FE52A5 /* MovieQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieQuery.swift; sourceTree = "<group>"; };
@@ -1103,6 +1191,10 @@
 		5A2E61212EA78AFF00965EAA /* Application */ = {
 			isa = PBXGroup;
 			children = (
+				E477DFA32EAA9A4400F8A629 /* DIContainer */,
+				E477DFA42EAA9A4400F8A629 /* TuyaDeviceService.swift */,
+				E477DFA52EAA9A4400F8A629 /* TuyaSDKConfiguration.swift */,
+				E477DFA62EAA9A4400F8A629 /* TuyaSDKInitializer.swift */,
 				5A2E611B2EA78AFF00965EAA /* DIContainer */,
 				5A2E611C2EA78AFF00965EAA /* AppAppearance.swift */,
 				5A2E611D2EA78AFF00965EAA /* AppConfigurations.swift */,
@@ -1253,6 +1345,11 @@
 		5A2E61472EA78AFF00965EAA /* Entities */ = {
 			isa = PBXGroup;
 			children = (
+				E477DF6C2EAA983200F8A629 /* CleaningRecord.swift */,
+				E477DF6D2EAA983200F8A629 /* Device.swift */,
+				E477DF6E2EAA983200F8A629 /* DeviceSettings.swift */,
+				E477DF6F2EAA983200F8A629 /* Pet.swift */,
+				E477DF702EAA983200F8A629 /* User.swift */,
 				5A2E61452EA78AFF00965EAA /* Movie.swift */,
 				5A2E61462EA78AFF00965EAA /* MovieQuery.swift */,
 			);
@@ -1557,6 +1654,7 @@
 		5A2E61952EA78AFF00965EAA /* Presentation */ = {
 			isa = PBXGroup;
 			children = (
+				E477DF8B2EAA989900F8A629 /* Scenes */,
 				5A2E61842EA78AFF00965EAA /* MoviesScene */,
 				5A2E61862EA78AFF00965EAA /* TuyaDevices */,
 				5A2E61942EA78AFF00965EAA /* Utils */,
@@ -2066,6 +2164,82 @@
 			path = Stubs;
 			sourceTree = "<group>";
 		};
+		E477DF832EAA989900F8A629 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				E477DF802EAA989900F8A629 /* AuthOptionsViewController.swift */,
+				E477DF812EAA989900F8A629 /* LoginViewController.swift */,
+				E477DF822EAA989900F8A629 /* RegisterViewController.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		E477DF852EAA989900F8A629 /* DeviceControl */ = {
+			isa = PBXGroup;
+			children = (
+				E477DF842EAA989900F8A629 /* DeviceControlViewController.swift */,
+			);
+			path = DeviceControl;
+			sourceTree = "<group>";
+		};
+		E477DF8A2EAA989900F8A629 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				E477DF892EAA989900F8A629 /* SplashViewController.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		E477DF8B2EAA989900F8A629 /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				E477DFC52EAAA3C600F8A629 /* DevicePairing */,
+				E477DFB92EAA9BAD00F8A629 /* DeviceList */,
+				E477DF832EAA989900F8A629 /* Auth */,
+				E477DF852EAA989900F8A629 /* DeviceControl */,
+				E477DF8A2EAA989900F8A629 /* Splash */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		E477DFA32EAA9A4400F8A629 /* DIContainer */ = {
+			isa = PBXGroup;
+			children = (
+				E477DFA12EAA9A4400F8A629 /* AppDIContainer.swift */,
+				E477DFA22EAA9A4400F8A629 /* MoviesSceneDIContainer.swift */,
+			);
+			path = DIContainer;
+			sourceTree = "<group>";
+		};
+		E477DFB92EAA9BAD00F8A629 /* DeviceList */ = {
+			isa = PBXGroup;
+			children = (
+				E477DFB62EAA9BAD00F8A629 /* DeviceCardView.swift */,
+				E477DFB72EAA9BAD00F8A629 /* DeviceListViewController.swift */,
+				E477DFB82EAA9BAD00F8A629 /* DeviceListViewModel.swift */,
+			);
+			path = DeviceList;
+			sourceTree = "<group>";
+		};
+		E477DFC52EAAA3C600F8A629 /* DevicePairing */ = {
+			isa = PBXGroup;
+			children = (
+				E477DFC92EAAAD8600F8A629 /* DevicePairingViewModel.swift */,
+				E477DFCA2EAAAD8600F8A629 /* DevicePairingViewStyle.swift */,
+				E477DFCC2EAAAD8600F8A629 /* SwiftUI */,
+				E477DFC42EAAA3C600F8A629 /* DevicePairingViewController.swift */,
+			);
+			path = DevicePairing;
+			sourceTree = "<group>";
+		};
+		E477DFCC2EAAAD8600F8A629 /* SwiftUI */ = {
+			isa = PBXGroup;
+			children = (
+				E477DFCB2EAAAD8600F8A629 /* DevicePairingView.swift */,
+			);
+			path = SwiftUI;
+			sourceTree = "<group>";
+		};
 		FC7408122165557500FE52A5 /* PersistentStorages */ = {
 			isa = PBXGroup;
 			children = (
@@ -2230,6 +2404,28 @@
 			buildActionMask = 2147483647;
 			files = (
 				1F02DE3522F8507500E40C3A /* MoviesSceneUITests.swift in Sources */,
+				E477DF9A2EAA989900F8A629 /* DeviceControlViewController.swift in Sources */,
+				E477DFA72EAA9A4400F8A629 /* TuyaSDKInitializer.swift in Sources */,
+				E477DFCD2EAAAD8600F8A629 /* DevicePairingViewModel.swift in Sources */,
+				E477DFCE2EAAAD8600F8A629 /* DevicePairingViewStyle.swift in Sources */,
+				E477DFCF2EAAAD8600F8A629 /* DevicePairingView.swift in Sources */,
+				E477DFA82EAA9A4400F8A629 /* TuyaDeviceService.swift in Sources */,
+				E477DFA92EAA9A4400F8A629 /* MoviesSceneDIContainer.swift in Sources */,
+				E477DFAA2EAA9A4400F8A629 /* AppDIContainer.swift in Sources */,
+				E477DFC62EAAA3C600F8A629 /* DevicePairingViewController.swift in Sources */,
+				E477DFAB2EAA9A4400F8A629 /* TuyaSDKConfiguration.swift in Sources */,
+				E477DF9B2EAA989900F8A629 /* AuthOptionsViewController.swift in Sources */,
+				E477DFBD2EAA9BAD00F8A629 /* DeviceListViewModel.swift in Sources */,
+				E477DFBE2EAA9BAD00F8A629 /* DeviceCardView.swift in Sources */,
+				E477DFBF2EAA9BAD00F8A629 /* DeviceListViewController.swift in Sources */,
+				E477DF9D2EAA989900F8A629 /* SplashViewController.swift in Sources */,
+				E477DF9E2EAA989900F8A629 /* RegisterViewController.swift in Sources */,
+				E477DF9F2EAA989900F8A629 /* LoginViewController.swift in Sources */,
+				E477DF7B2EAA983200F8A629 /* CleaningRecord.swift in Sources */,
+				E477DF7C2EAA983200F8A629 /* DeviceSettings.swift in Sources */,
+				E477DF7D2EAA983200F8A629 /* Device.swift in Sources */,
+				E477DF7E2EAA983200F8A629 /* User.swift in Sources */,
+				E477DF7F2EAA983200F8A629 /* Pet.swift in Sources */,
 				1F57F8D423C656F600981E09 /* AccessibilityIdentifier.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -2249,14 +2445,23 @@
 				1F4102F4240BEE6A00EC014A /* UseCase.swift in Sources */,
 				FC74081A2165574400FE52A5 /* MovieQuery.swift in Sources */,
 				1FFF12A72439FA9E00937EE4 /* CoreDataMoviesResponseStorage.swift in Sources */,
+				E477DF8C2EAA989900F8A629 /* DeviceControlViewController.swift in Sources */,
+				E477DF8D2EAA989900F8A629 /* AuthOptionsViewController.swift in Sources */,
+				E477DF8F2EAA989900F8A629 /* SplashViewController.swift in Sources */,
+				E477DF902EAA989900F8A629 /* RegisterViewController.swift in Sources */,
+				E477DF912EAA989900F8A629 /* LoginViewController.swift in Sources */,
 				1FFFC835221B0041007D99D2 /* DefaultMoviesRepository.swift in Sources */,
 				1FE49D8B230AA7C200D1D42E /* MoviesListTableViewController.swift in Sources */,
+				E477DFC72EAAA3C600F8A629 /* DevicePairingViewController.swift in Sources */,
 				1FA533E2201EF5F700747E55 /* APIEndpoints.swift in Sources */,
 				1F77930F222C0DF2004E034C /* StoryboardInstantiable.swift in Sources */,
 				1FE49D84230AA7C200D1D42E /* MoviesQueriesItemCell.swift in Sources */,
 				1FF53EB423688893008D6CCC /* DataTransferError+ConnectionError.swift in Sources */,
 				1F53E2B623125896008D6A05 /* UIViewController+AddChild.swift in Sources */,
 				1F84DED023006BDA00139F73 /* FetchRecentMovieQueriesUseCase.swift in Sources */,
+				E477DFD32EAAAD8600F8A629 /* DevicePairingViewModel.swift in Sources */,
+				E477DFD42EAAAD8600F8A629 /* DevicePairingViewStyle.swift in Sources */,
+				E477DFD52EAAAD8600F8A629 /* DevicePairingView.swift in Sources */,
 				1FFF12A42439F2E700937EE4 /* MoviesResponseStorage.swift in Sources */,
 				1F2AB951242789B80010DEEE /* MoviesResponseDTO+Mapping.swift in Sources */,
 				1FFF1AD5243B966600937EE4 /* MoviesListItemViewModel.swift in Sources */,
@@ -2269,6 +2474,14 @@
 				1F57F8D223C656F600981E09 /* AccessibilityIdentifier.swift in Sources */,
 				1F0CEFCF23436B67004141FA /* ConnectionError.swift in Sources */,
 				1F05A6CC2220A2CB001E2801 /* SearchMoviesUseCase.swift in Sources */,
+				E477DFC02EAA9BAD00F8A629 /* DeviceListViewModel.swift in Sources */,
+				E477DFC12EAA9BAD00F8A629 /* DeviceCardView.swift in Sources */,
+				E477DFC22EAA9BAD00F8A629 /* DeviceListViewController.swift in Sources */,
+				E477DF762EAA983200F8A629 /* CleaningRecord.swift in Sources */,
+				E477DF772EAA983200F8A629 /* DeviceSettings.swift in Sources */,
+				E477DF782EAA983200F8A629 /* Device.swift in Sources */,
+				E477DF792EAA983200F8A629 /* User.swift in Sources */,
+				E477DF7A2EAA983200F8A629 /* Pet.swift in Sources */,
 				1FA533D7201EF2B500747E55 /* AppDIContainer.swift in Sources */,
 				1F6B521323630016002FCDE9 /* RepositoryTask.swift in Sources */,
 				1F9034DF2307464700DEA4BD /* MoviesQueriesStorage.swift in Sources */,
@@ -2276,6 +2489,11 @@
 				1F1FC48B22E3693100BCBA8D /* Endpoint.swift in Sources */,
 				1FFFC831221B0041007D99D2 /* DefaultMoviesQueriesRepository.swift in Sources */,
 				5AD189242EA7800300764980 /* Movie+Stub.swift in Sources */,
+				E477DFB12EAA9A4400F8A629 /* TuyaSDKInitializer.swift in Sources */,
+				E477DFB22EAA9A4400F8A629 /* TuyaDeviceService.swift in Sources */,
+				E477DFB32EAA9A4400F8A629 /* MoviesSceneDIContainer.swift in Sources */,
+				E477DFB42EAA9A4400F8A629 /* AppDIContainer.swift in Sources */,
+				E477DFB52EAA9A4400F8A629 /* TuyaSDKConfiguration.swift in Sources */,
 				5AD189252EA7800300764980 /* DispatchQueueTypeMock.swift in Sources */,
 				1FD03807239098650016D05F /* CoreDataStorage.xcdatamodeld in Sources */,
 				1FE49D87230AA7C200D1D42E /* MovieDetailsViewController.swift in Sources */,
@@ -2319,6 +2537,9 @@
 				1F53E2B923125FAD008D6A05 /* MoviesQueryListItemViewModel.swift in Sources */,
 				1F57F8D323C656F600981E09 /* AccessibilityIdentifier.swift in Sources */,
 				1F9035412307758D00DEA4BD /* PosterImagesRepositoryMock.swift in Sources */,
+				E477DFD02EAAAD8600F8A629 /* DevicePairingViewModel.swift in Sources */,
+				E477DFD12EAAAD8600F8A629 /* DevicePairingViewStyle.swift in Sources */,
+				E477DFD22EAAAD8600F8A629 /* DevicePairingView.swift in Sources */,
 				1F474F2E22356C7F0092DB4B /* MoviesRepository.swift in Sources */,
 				1F9034DC2307291800DEA4BD /* FetchRecentMovieQueriesUseCase.swift in Sources */,
 				1FE49D9B230AEC4F00D1D42E /* MoviesListViewModel.swift in Sources */,
@@ -2334,6 +2555,24 @@
 				1F9034C52306FF2D00DEA4BD /* NetworkService.swift in Sources */,
 				1F9034D32307161D00DEA4BD /* NetworkSessionManagerMock.swift in Sources */,
 				1FFF1C10243B9ABB00937EE4 /* MoviesListItemViewModel.swift in Sources */,
+				E477DF712EAA983200F8A629 /* CleaningRecord.swift in Sources */,
+				E477DF722EAA983200F8A629 /* DeviceSettings.swift in Sources */,
+				E477DF732EAA983200F8A629 /* Device.swift in Sources */,
+				E477DF742EAA983200F8A629 /* User.swift in Sources */,
+				E477DF752EAA983200F8A629 /* Pet.swift in Sources */,
+				E477DF932EAA989900F8A629 /* DeviceControlViewController.swift in Sources */,
+				E477DF942EAA989900F8A629 /* AuthOptionsViewController.swift in Sources */,
+				E477DF962EAA989900F8A629 /* SplashViewController.swift in Sources */,
+				E477DFAC2EAA9A4400F8A629 /* TuyaSDKInitializer.swift in Sources */,
+				E477DFAD2EAA9A4400F8A629 /* TuyaDeviceService.swift in Sources */,
+				E477DFAE2EAA9A4400F8A629 /* MoviesSceneDIContainer.swift in Sources */,
+				E477DFBA2EAA9BAD00F8A629 /* DeviceListViewModel.swift in Sources */,
+				E477DFBB2EAA9BAD00F8A629 /* DeviceCardView.swift in Sources */,
+				E477DFBC2EAA9BAD00F8A629 /* DeviceListViewController.swift in Sources */,
+				E477DFAF2EAA9A4400F8A629 /* AppDIContainer.swift in Sources */,
+				E477DFB02EAA9A4400F8A629 /* TuyaSDKConfiguration.swift in Sources */,
+				E477DF972EAA989900F8A629 /* RegisterViewController.swift in Sources */,
+				E477DF982EAA989900F8A629 /* LoginViewController.swift in Sources */,
 				1F84DECE2300677B00139F73 /* Observable.swift in Sources */,
 				1F474F3022356C7F0092DB4B /* MoviesQueriesRepository.swift in Sources */,
 				1F9034D1230714B900DEA4BD /* NetworkConfigurableMock.swift in Sources */,
@@ -2342,6 +2581,7 @@
 				1F474F2F22356C7F0092DB4B /* PosterImagesRepository.swift in Sources */,
 				1FE49D9D230AEC5D00D1D42E /* MoviesQueryListViewModel.swift in Sources */,
 				1F474F2A22356C7F0092DB4B /* Movie.swift in Sources */,
+				E477DFC82EAAA3C600F8A629 /* DevicePairingViewController.swift in Sources */,
 				1F90353723076B8A00DEA4BD /* MovieDetailsViewModelTests.swift in Sources */,
 				1F474F2822356C7F0092DB4B /* Cancellable.swift in Sources */,
 				1F0CEFD023436B8B004141FA /* ConnectionError.swift in Sources */,

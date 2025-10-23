@@ -1,7 +1,8 @@
 import Foundation
-#if !targetEnvironment(simulator)
-import ThingSmartHomeKit
-#endif
+// 涂鸦SDK导入 - 需要安装CocoaPods后取消注释
+// #if !targetEnvironment(simulator)
+// import ThingSmartHomeKit
+// #endif
 
 // MARK: - 涂鸦SDK配置
 public struct TuyaSDKConfiguration {
@@ -29,6 +30,12 @@ public class TuyaSDKManager {
 
     /// 初始化SDK
     public func initialize(with configuration: TuyaSDKConfiguration) {
+        print("⚠️ 涂鸦SDK未安装，跳过初始化")
+        print("💡 请先运行 'pod install' 安装依赖")
+        _isInitialized = false
+        
+        // 安装CocoaPods后取消下面的注释
+        /*
         #if targetEnvironment(simulator)
         print("⚠️ 涂鸦SDK不支持模拟器环境，跳过初始化")
         _isInitialized = false
@@ -44,19 +51,30 @@ public class TuyaSDKManager {
         print("📱 App Key: \(configuration.appKey.prefix(10))...")
         print("🔑 Secret Key: \(configuration.secretKey.prefix(10))...")
         #endif
+        */
     }
 
     /// 检查初始化状态
     public var isInitialized: Bool {
+        return false  // 未安装SDK，始终返回false
+        
+        // 安装CocoaPods后取消下面的注释
+        /*
         #if targetEnvironment(simulator)
         return false
         #else
         return _isInitialized && ThingSmartSDK.sharedInstance().isInitialized
         #endif
+        */
     }
 
     /// 重置SDK
     public func reset() {
+        print("⚠️ 涂鸦SDK未安装，跳过重置")
+        _isInitialized = false
+        
+        // 安装CocoaPods后取消下面的注释
+        /*
         #if targetEnvironment(simulator)
         print("⚠️ 涂鸦SDK不支持模拟器环境，跳过重置")
         _isInitialized = false
@@ -64,6 +82,7 @@ public class TuyaSDKManager {
         ThingSmartSDK.sharedInstance().stop()
         _isInitialized = false
         #endif
+        */
     }
 }
 

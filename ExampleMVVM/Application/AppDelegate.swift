@@ -13,20 +13,15 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
     ) -> Bool {
 
-        // 涂鸦SDK初始化（需要安装CocoaPods依赖后才能使用）
-        // TODO: 安装依赖后取消注释
-        // TuyaSDKInitializer.shared.initializeTuyaSDK()
+        // 涂鸦SDK初始化（当前未安装，会显示提示信息）
+        TuyaSDKInitializer.shared.initializeTuyaSDK()
 
         AppAppearance.setupAppearance()
         window = UIWindow(frame: UIScreen.main.bounds)
-        let navigationController = UINavigationController()
-
-        window?.rootViewController = navigationController
-        appFlowCoordinator = AppFlowCoordinator(
-            navigationController: navigationController,
-            appDIContainer: appDIContainer
-        )
-        appFlowCoordinator?.start()
+        
+        // 启动Splash页面
+        let splashViewController = SplashViewController()
+        window?.rootViewController = splashViewController
         window?.makeKeyAndVisible()
 
         return true

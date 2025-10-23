@@ -39,26 +39,6 @@ public protocol TuyaDeviceServiceProtocol {
     func getDeviceStatus(deviceId: String) -> AnyPublisher<[String: Any], Error>
 }
 
-public enum TuyaSDKError: Error, LocalizedError {
-    case notInitialized
-    case invalidConfiguration
-    case networkError(String)
-    case authenticationFailed(String)
-
-    public var errorDescription: String? {
-        switch self {
-        case .notInitialized:
-            return "涂鸦SDK未初始化"
-        case .invalidConfiguration:
-            return "涂鸦SDK配置无效"
-        case .networkError(let message):
-            return "网络错误: \(message)"
-        case .authenticationFailed(let message):
-            return "认证失败: \(message)"
-        }
-    }
-}
-
 // 模拟器环境下的模拟实现
 public class TuyaDeviceService: TuyaDeviceServiceProtocol {
     public init() {}
